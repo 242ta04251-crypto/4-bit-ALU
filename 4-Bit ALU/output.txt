@@ -1,0 +1,14 @@
+======================================
+        4-BIT ALU TESTBENCH
+======================================
+ADD : A=0011 B=0101 OUT=1000 CARRY=0 ZERO=0
+SUB : A=1000 B=0011 OUT=0101 CARRY=0 ZERO=0
+AND : A=1100 B=1010 OUT=1000 CARRY=0 ZERO=0
+OR  : A=1100 B=1010 OUT=1110 CARRY=0 ZERO=0
+XOR : A=1100 B=1010 OUT=0110 CARRY=0 ZERO=0
+NOT : A=1010 OUT=0101 ZERO=0
+SHL : A=1001 OUT=0010 CARRY=1 ZERO=0
+SHR : A=1001 OUT=0100 CARRY=1 ZERO=0
+======================================
+          TEST COMPLETE
+======================================
